@@ -13,3 +13,7 @@ function multiplicacao() {
 function divisao() {
     alert("Operação selecionada: Divisão");
 }
+
+function calcular() {
+    alert("Você clicou no botão de calcular!")
+}

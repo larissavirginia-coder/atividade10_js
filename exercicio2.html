@@ -4,20 +4,56 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Exercício 2</title>
+    <style>
+        body{
+            background-color: #FFC5D3;
+        }
+
+        input{
+            background-color: antiquewhite;
+            border: 1px solid transparent;
+            border-radius: 7px;
+            
+        }
+
+        input::placeholder{
+            color: rgb(235, 125, 207);
+        }
+
+        input:focus{
+            border-color: rgb(226, 43, 180);
+            outline: none;
+        }
+
+        .botao{
+        background-color: rgb(235, 125, 207);
+        cursor: pointer;
+        border-radius: 7px;
+        border: 1px solid transparent;
+        }
+
+        .botao:focus{
+            border-color: rgb(226, 43, 180);
+            outline: none;
+        }
+
+
+    </style>
 </head>
 <body>
     <h2>Exercício 2 - Minicalculadora</h2>
     <form>
         <label>Digite um número:</label><br>
-        <input type="number" placeholder="primeiro número">
+        <input type="number" placeholder="primeiro número"><br><br>
 
         <label>Digite o outro número:</label><br>
-        <input type="number" placeholder="segundo número">
+        <input type="number" placeholder="segundo número"><br>
 
-        <button onclick="soma()">+</button>
-        <button onclick="subtracao()">-</button>
-        <button onclick="multiplicacao()">×</button>
-        <button onclick="divisao()">÷</button>
+        <button class="botao" onclick="soma()">+</button>
+        <button class="botao" onclick="subtracao()">-</button>
+        <button class="botao" onclick="multiplicacao()">×</button>
+        <button class="botao" onclick="divisao()">÷</button>
+        <button class="botao" onclick="calcular()">Calcular</button>
     </form>
 
 <script src="exercicio2.js"></script>
